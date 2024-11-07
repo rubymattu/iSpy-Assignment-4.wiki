@@ -6,7 +6,7 @@ digital threats while empowering them with complete control over their personal 
 
 ## Key Software Offerings:
 
-1. ### GhostNet: This encrypted virtual private network (VPN) is designed to offer unparalleled security by anonymizing internet traffic and preventing data leaks. GhostNet uses military-grade encryption protocols and integrates with advanced threat detection to safeguard users against unauthorized tracking, surveillance, and data interception across networks worldwide.
+1. ### GhostNet ###: This encrypted virtual private network (VPN) is designed to offer unparalleled security by anonymizing internet traffic and preventing data leaks. GhostNet uses military-grade encryption protocols and integrates with advanced threat detection to safeguard users against unauthorized tracking, surveillance, and data interception across networks worldwide.
 
 2. ### iSecure Vault: iSpy’s secure cloud storage solution, iSecure Vault, is built with end-to-end encryption, meaning only the user can access and decrypt their data. Unlike traditional cloud storage providers, iSecure Vault ensures that even iSpy cannot access stored files, making it ideal for users who prioritize confidentiality and control over sensitive information.
 
