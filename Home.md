@@ -8,8 +8,8 @@ digital threats while empowering them with complete control over their personal 
 
 
 # Reasoning
-The MPL 2.0 is used because emphasize user protection and trust, aligning well with iSpy’s goals for secure, privacy-focused software.
-MPL 2.0 offers a more flexible middle-ground, still protecting core code while being enterprise-friendly if iSpy wants to reach a broader audience.
+* The MPL 2.0 is used because emphasize user protection and trust, aligning well with iSpy’s goals for secure, privacy-focused software.
+* MPL 2.0 offers a more flexible middle-ground, still protecting core code while being enterprise-friendly if iSpy wants to reach a broader audience.
 
 
 # Conclusion
