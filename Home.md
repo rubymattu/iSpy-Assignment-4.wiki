@@ -1,5 +1,5 @@
-![Company logo](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_cH7xJgbpi5kLkWfgoXQrTl2NhSKan6ltSQ&s "The Company logo")
-# Introduction
+
+# Introduction  ![Company logo](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_cH7xJgbpi5kLkWfgoXQrTl2NhSKan6ltSQ&s "The Company logo")
 iSpy is a privacy-first software company dedicated to protecting individuals and organizations from 
 digital threats while empowering them with complete control over their personal data. In an era where data breaches, surveillance, and cyber threats are ever-increasing, iSpy’s mission is to provide intuitive, robust software solutions that ensure confidentiality, security, and digital autonomy.
 
