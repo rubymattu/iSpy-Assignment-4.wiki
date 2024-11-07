@@ -29,5 +29,5 @@ A privacy-focused browser extension, TraceLess actively monitors and blocks trac
 Spy envisions a future where personal data remains just that—personal. By developing user-friendly, high-security tools, they aim to return data ownership to the individual and create a safer digital environment where privacy is respected and data breaches are a relic of the past. iSpy is committed to transparency, ethical data use, and empowering users with the knowledge and tools they need to protect themselves in an increasingly interconnected world.
 
 * ## More about the license
-MPL 2.0 is a middle-ground license that requires only the modified files to be open-sourced, while other files can remain proprietary. This allows flexibility for developers to integrate iSpy’s software with other systems while ensuring that improvements to core files remain available to the community.
+  MPL 2.0 is a middle-ground license that requires only the modified files to be open-sourced, while other files can       remain proprietary. This allows flexibility for developers to integrate iSpy’s software with other systems while ensuring that improvements to core files remain available to the community.
 
