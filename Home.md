@@ -6,11 +6,14 @@ digital threats while empowering them with complete control over their personal 
 
 ## Key Software Offerings:
 
-1. ### GhostNet ###: This encrypted virtual private network (VPN) is designed to offer unparalleled security by anonymizing internet traffic and preventing data leaks. GhostNet uses military-grade encryption protocols and integrates with advanced threat detection to safeguard users against unauthorized tracking, surveillance, and data interception across networks worldwide.
+1. ### GhostNet: 
+This encrypted virtual private network (VPN) is designed to offer unparalleled security by anonymizing internet traffic and preventing data leaks. GhostNet uses military-grade encryption protocols and integrates with advanced threat detection to safeguard users against unauthorized tracking, surveillance, and data interception across networks worldwide.
 
-2. ### iSecure Vault: iSpy’s secure cloud storage solution, iSecure Vault, is built with end-to-end encryption, meaning only the user can access and decrypt their data. Unlike traditional cloud storage providers, iSecure Vault ensures that even iSpy cannot access stored files, making it ideal for users who prioritize confidentiality and control over sensitive information.
+2. ### iSecure Vault: 
+iSpy’s secure cloud storage solution, iSecure Vault, is built with end-to-end encryption, meaning only the user can access and decrypt their data. Unlike traditional cloud storage providers, iSecure Vault ensures that even iSpy cannot access stored files, making it ideal for users who prioritize confidentiality and control over sensitive information.
 
-3. ### TraceLess: A privacy-focused browser extension, TraceLess actively monitors and blocks tracking cookies, fingerprinting scripts, and other tracking technologies that websites and advertisers use to gather personal data. It also provides regular reports on potential privacy threats and a real-time “privacy score” based on a user’s browsing behavior, offering tools to maintain an anonymous digital footprint.
+3. ### TraceLess: 
+A privacy-focused browser extension, TraceLess actively monitors and blocks tracking cookies, fingerprinting scripts, and other tracking technologies that websites and advertisers use to gather personal data. It also provides regular reports on potential privacy threats and a real-time “privacy score” based on a user’s browsing behavior, offering tools to maintain an anonymous digital footprint.
 
 # License 📃  
 
